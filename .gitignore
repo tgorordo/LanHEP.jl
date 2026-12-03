@@ -1,0 +1,6 @@
+/Manifest*.toml
+
+# Nix / direnv
+result
+result-*
+.direnv/
